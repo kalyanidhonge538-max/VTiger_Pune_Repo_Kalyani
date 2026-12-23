@@ -6,6 +6,8 @@ public class Demo_KD {
 	@Test
 	public void test() {
 		System.out.println("Done");
+		
+		System.out.println("...test done...");
 	}
 
 }
